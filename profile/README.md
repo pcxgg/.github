@@ -23,7 +23,7 @@
 
 Separate inventories for every world. Group worlds together, keep survival and creative apart, and store it all in YAML, SQLite or MySQL.
 
-Spigot · Paper
+Spigot · Paper · Folia · Velocity
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/pcxgg/packmerger"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/packmerger/branding/BANNER.png" alt="PackMerger"></a>
