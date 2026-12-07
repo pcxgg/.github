@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/pcxgg/xinventories"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/xinventories/branding/BANNER.png" alt="xInventories"></a>
 
 **[xInventories](https://github.com/pcxgg/xinventories)**
@@ -25,7 +25,7 @@ Separate inventories for every world. Group worlds together, keep survival and c
 
 Spigot · Paper · Folia · Velocity
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/pcxgg/packmerger"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/packmerger/branding/BANNER.png" alt="PackMerger"></a>
 
 **[PackMerger](https://github.com/pcxgg/packmerger)**
@@ -34,7 +34,9 @@ Many resource packs in, one pack out. Merges the packs from all your plugins, ho
 
 Spigot · Paper · Folia · Velocity · BungeeCord
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/pcxgg/hardcoreban"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/hardcoreban/branding/BANNER.png" alt="HardcoreBan"></a>
 
 **[HardcoreBan](https://github.com/pcxgg/hardcoreban)**
@@ -42,6 +44,15 @@ Spigot · Paper · Folia · Velocity · BungeeCord
 Death has consequences, but the game goes on. Timed death bans for hardcore worlds, with lives, revives and spectating.
 
 Spigot · Paper · Folia · Velocity
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/pcxgg/xhomes"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/xhomes/branding/BANNER.png" alt="xHomes"></a>
+
+**[xHomes](https://github.com/pcxgg/xhomes)**
+
+Set your homes, teleport back. Named homes with /home and /sethome, and a limit per rank.
+
+Spigot · Paper · Folia
 </td>
 </tr>
 </table>
