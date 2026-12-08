@@ -76,5 +76,5 @@ Bugs and feature requests go on the plugin's own issue tracker. Banners, icons a
 Everything here is free. If a plugin is useful on your server, a donation helps keep it maintained.
 
 <p align="center">
-  <a href="https://www.paypal.com/donate/?hosted_button_id=LU5GCGRG985YY"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/pcx/branding/graphite/DONATE.png" alt="Support development: donate with PayPal" width="300"></a>
+  <a href="https://donate.pcx.sh"><img src="https://raw.githubusercontent.com/pcxgg/branding/main/pcx/branding/graphite/DONATE.png" alt="Support development: donate with PayPal" width="300"></a>
 </p>
