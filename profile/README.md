@@ -63,6 +63,10 @@ Spigot · Paper · Folia
 - **Tested on real servers.** Each plugin has an end-to-end suite that boots a server and plays through it with bots.
 - **Open source.** MIT licensed, with documented APIs for other plugins to build on.
 
+## Also from PCX
+
+**[Kovu](https://kovu.gg)** is our Discord bot and web dashboard for running communities: your server's calm, competent mod.
+
 ## Get in touch
 
 Bugs and feature requests go on the plugin's own issue tracker. Banners, icons and other artwork live in [branding](https://github.com/pcxgg/branding).
